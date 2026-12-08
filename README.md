@@ -9,10 +9,12 @@ UI tests for a public demo shop ([Sauce Demo](https://www.saucedemo.com/)), writ
 - Empty username shows a validation message
 
 ## Run it
+```bash
 npm install
 npx playwright install
 npx playwright test
 npx playwright show-report
+```
 
 ## Structure
 - `tests/login.spec.js`: login test suite
