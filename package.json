@@ -1,0 +1,24 @@
+{
+  "name": "playwright-ui-tests",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hetarth26/Playwright-UI-Tests.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Hetarth26/Playwright-UI-Tests/issues"
+  },
+  "homepage": "https://github.com/Hetarth26/Playwright-UI-Tests#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
+  }
+}
